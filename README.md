@@ -68,25 +68,53 @@ at n=6 leaves the majority untouched at 5+1/4+2 and wounds
 it only at parity 3+3 — protection tracks majority size,
 not fraction.
 
+### v0.4.0 — hits-to-failure law + pinning-dose repair
+
+14 frozen claims (prereg_v0.4.0.md), scored seed 707, 200
+trials/point, robustness seed 808 (14/14 both). See
+results_v0.4.0.md. Headlines: 50-hit races at n=3/4/6/8 —
+erosion rate at band centre falls 0.00618 -> 0.00193 ->
+0.00031 -> 0.000013 per hit, exponential-or-steeper in n
+(exp fit on n=3,4,6 predicts held-out n=8 within a factor
+3.3, beating power/linear; robustness factor 3.9 of a
+factor-4 bar, stated plainly); hits-to-failure multiplies
+~3-6x per added membrane; code-blind pinning dose between
+hits (8-16x baseline) does not repair (via20 ~0.11-0.14 vs
+0.095 none), while a code-directed dose repairs in
+proportion to dose x duration and at a_code=1 holds
+viability at 1.000 — repair is an information problem, not
+a strength or time problem.
+
 ## Files
 
 - `prereg_v0.1.0.md` / `prereg_v0.2.0.md` / `prereg_v0.3.0.md`
-  — frozen claims and bars, before measuring
+  / `prereg_v0.4.0.md` — frozen claims and bars, before
+  measuring
 - `collision.py` — simulation module (unchanged in v0.2.0/
-  v0.3.0; `run_collision` takes any number of cold membranes)
+  v0.3.0/v0.4.0; `run_collision` takes any number of cold
+  membranes)
 - `fatigue.py` — v0.3.0 helpers (rest, repeated hits,
   majority/dissenter readout)
-- `run_v010.py` / `run_v020.py` / `run_v030.py` — scored runs
-  + claim evaluation (`--seed`, `--out`, `--trials`)
+- `hits.py` — v0.4.0 helpers (fast trig-identity integrator,
+  equivalence-tested vs `collision.py`; repair doses;
+  failure-time / erosion-rate / scaling readouts)
+- `run_v010.py` / `run_v020.py` / `run_v030.py` /
+  `run_v040.py` — scored runs + claim evaluation (`--seed`,
+  `--out`, `--trials`; v0.4.0 also `--workers`, results
+  invariant to it)
 - `test_collision.py` / `test_collision_v020.py` /
-  `test_collision_v030.py` — unit tests
+  `test_collision_v030.py` / `test_collision_v040.py` —
+  unit tests
 - `results_v0.1.0.md` / `.json`, `results_v0.2.0.md` / `.json`,
-  `results_v0.3.0.md` / `.json` — measured results
+  `results_v0.3.0.md` / `.json`, `results_v0.4.0.md` /
+  `.json` — measured results
 
 Run: `python run_v010.py` / `python run_v020.py` /
-`python run_v030.py` (deterministic; reproduce the JSONs).
+`python run_v030.py` / `python run_v040.py` (deterministic;
+reproduce the JSONs).
 Tests: `python -m pytest test_collision.py
-test_collision_v020.py test_collision_v030.py -q`.
+test_collision_v020.py test_collision_v030.py
+test_collision_v040.py -q`.
 
 ## Honest limits
 
