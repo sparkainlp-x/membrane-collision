@@ -85,10 +85,30 @@ proportion to dose x duration and at a_code=1 holds
 viability at 1.000 — repair is an information problem, not
 a strength or time problem.
 
+### v0.5.0 — repair by coupling to the majority
+
+16 frozen claims (prereg_v0.5.0.md), scored seed 909, 200
+trials (600 specimens, paired arms), robustness seed 1010
+(15/16 both; C16 dissenter-conversion fails on both).
+See results_v0.5.0.md. Headlines: after the standard
+fatigue protocol (n=3, eta=2.0, 10 hits, via 0.345), two
+agreeing healthy partners at g=0.5, tau=10 repair fully
+(via 1.000, fid 1.000), reaching the code-directed bound
+with no external code knowledge and healers untouched;
+threshold near total pull m*g ~ 0.5-1.0, dose g*tau with
+a sharp knee; a single healer pays (partner fid 0.980);
+a dissenter majority imprints the wrong code as
+completely as a healthy one repairs (fid-to-dissenter
+0.999); the fatigued trio is decode-synchronized
+(agreement 1.000) and mutual coupling repairs exactly
+nothing, while independently wounded partners repair
+each other (via 0.890) — the information is in error
+independence.
+
 ## Files
 
 - `prereg_v0.1.0.md` / `prereg_v0.2.0.md` / `prereg_v0.3.0.md`
-  / `prereg_v0.4.0.md` — frozen claims and bars, before
+  / `prereg_v0.4.0.md` / `prereg_v0.5.0.md` — frozen claims and bars, before
   measuring
 - `collision.py` — simulation module (unchanged in v0.2.0/
   v0.3.0/v0.4.0; `run_collision` takes any number of cold
@@ -98,23 +118,26 @@ a strength or time problem.
 - `hits.py` — v0.4.0 helpers (fast trig-identity integrator,
   equivalence-tested vs `collision.py`; repair doses;
   failure-time / erosion-rate / scaling readouts)
+- `majority.py` — v0.5.0 helpers (wound pool, batched
+  coupling repair, mutual wounded repair, recovery
+  summaries)
 - `run_v010.py` / `run_v020.py` / `run_v030.py` /
-  `run_v040.py` — scored runs + claim evaluation (`--seed`,
-  `--out`, `--trials`; v0.4.0 also `--workers`, results
-  invariant to it)
+  `run_v040.py` / `run_v050.py` — scored runs + claim
+  evaluation (`--seed`, `--out`, `--trials`; v0.4.0 also
+  `--workers`, results invariant to it)
 - `test_collision.py` / `test_collision_v020.py` /
-  `test_collision_v030.py` / `test_collision_v040.py` —
-  unit tests
+  `test_collision_v030.py` / `test_collision_v040.py` /
+  `test_collision_v050.py` — unit tests
 - `results_v0.1.0.md` / `.json`, `results_v0.2.0.md` / `.json`,
-  `results_v0.3.0.md` / `.json`, `results_v0.4.0.md` /
-  `.json` — measured results
+  `results_v0.3.0.md` / `.json`, `results_v0.4.0.md` / `.json`,
+  `results_v0.5.0.md` / `.json` — measured results
 
 Run: `python run_v010.py` / `python run_v020.py` /
-`python run_v030.py` / `python run_v040.py` (deterministic;
-reproduce the JSONs).
+`python run_v030.py` / `python run_v040.py` /
+`python run_v050.py` (deterministic; reproduce the JSONs).
 Tests: `python -m pytest test_collision.py
 test_collision_v020.py test_collision_v030.py
-test_collision_v040.py -q`.
+test_collision_v040.py test_collision_v050.py -q`.
 
 ## Honest limits
 

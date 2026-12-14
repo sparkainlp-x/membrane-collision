@@ -1,0 +1,313 @@
+{
+  "arms": {
+    "blind_pin4": {
+      "fidelity": 0.8755208333333333,
+      "viable": 0.345
+    },
+    "code025": {
+      "fidelity": 0.8867708333333333,
+      "viable": 0.445
+    },
+    "code1": {
+      "fidelity": 0.9967708333333334,
+      "viable": 1.0
+    },
+    "diss_compl_m1_g1": {
+      "fidelity": 0.20809027777777778,
+      "fidelity_to_dissenter": 0.7919097222222222,
+      "g": 1.0,
+      "partner_fidelity": 0.7919444444444443,
+      "partner_slot_fidelity": [
+        0.7919444444444443
+      ],
+      "partner_viable": 0.14,
+      "tau": 10.0,
+      "viable": 0.0
+    },
+    "diss_compl_m2_g05": {
+      "fidelity": 0.0005555555555555556,
+      "fidelity_to_dissenter": 0.9994444444444446,
+      "g": 0.5,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0,
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 10.0,
+      "viable": 0.0
+    },
+    "diss_stripes_m2_g1": {
+      "fidelity": 0.666701388888889,
+      "fidelity_to_dissenter": 0.9999652777777779,
+      "g": 1.0,
+      "partner_fidelity": 0.9999652777777779,
+      "partner_slot_fidelity": [
+        0.9999652777777779,
+        0.9999652777777779
+      ],
+      "partner_viable": 1.0,
+      "tau": 10.0,
+      "viable": 0.0
+    },
+    "indep_wounded_m1_g05": {
+      "fidelity": 0.9333333333333333,
+      "g": 0.5,
+      "partner_fidelity": 0.9314583333333334,
+      "partner_slot_fidelity": [
+        0.9314583333333334
+      ],
+      "partner_viable": 0.74,
+      "tau": 10.0,
+      "viable": 0.775
+    },
+    "indep_wounded_m2_g05": {
+      "fidelity": 0.9521875,
+      "g": 0.5,
+      "partner_fidelity": 0.9383333333333334,
+      "partner_slot_fidelity": [
+        0.9364583333333333,
+        0.9402083333333333
+      ],
+      "partner_viable": 0.8075,
+      "tau": 10.0,
+      "viable": 0.89
+    },
+    "maj_m1_g025": {
+      "fidelity": 0.8917013888888887,
+      "g": 0.25,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 10.0,
+      "viable": 0.47333333333333333
+    },
+    "maj_m1_g05": {
+      "fidelity": 0.9626041666666667,
+      "g": 0.5,
+      "partner_fidelity": 0.9872222222222221,
+      "partner_slot_fidelity": [
+        0.9872222222222221
+      ],
+      "partner_viable": 1.0,
+      "tau": 10.0,
+      "viable": 0.9416666666666667
+    },
+    "maj_m1_g1": {
+      "fidelity": 0.9796527777777779,
+      "g": 1.0,
+      "partner_fidelity": 0.9796875,
+      "partner_slot_fidelity": [
+        0.9796875
+      ],
+      "partner_viable": 0.9966666666666667,
+      "tau": 10.0,
+      "viable": 0.9966666666666667
+    },
+    "maj_m2_g01": {
+      "fidelity": 0.8851388888888888,
+      "g": 0.1,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0,
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 10.0,
+      "viable": 0.4266666666666667
+    },
+    "maj_m2_g025": {
+      "fidelity": 0.9503819444444446,
+      "g": 0.25,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0,
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 10.0,
+      "viable": 0.84
+    },
+    "maj_m2_g05": {
+      "fidelity": 0.9998958333333333,
+      "g": 0.5,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0,
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 10.0,
+      "viable": 1.0
+    },
+    "maj_m2_g05_tau1": {
+      "fidelity": 0.8870833333333333,
+      "g": 0.5,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0,
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 1.0,
+      "viable": 0.44666666666666666
+    },
+    "maj_m2_g05_tau2": {
+      "fidelity": 0.907222222222222,
+      "g": 0.5,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0,
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 2.0,
+      "viable": 0.565
+    },
+    "maj_m2_g05_tau5": {
+      "fidelity": 0.9898611111111112,
+      "g": 0.5,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0,
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 5.0,
+      "viable": 1.0
+    },
+    "maj_m2_g1_tau1": {
+      "fidelity": 0.9136805555555554,
+      "g": 1.0,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0,
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 1.0,
+      "viable": 0.6133333333333333
+    },
+    "maj_m2_g1_tau2": {
+      "fidelity": 0.9860416666666667,
+      "g": 1.0,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0,
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 2.0,
+      "viable": 0.9983333333333333
+    },
+    "maj_m3_g025": {
+      "fidelity": 0.9954513888888887,
+      "g": 0.25,
+      "partner_fidelity": 1.0,
+      "partner_slot_fidelity": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "partner_viable": 1.0,
+      "tau": 10.0,
+      "viable": 1.0
+    },
+    "mix_1H1D_g05": {
+      "fidelity": 0.8877430555555557,
+      "g": 0.5,
+      "partner_fidelity": 0.60984375,
+      "partner_slot_fidelity": [
+        0.9498263888888889,
+        0.730138888888889
+      ],
+      "partner_viable": 0.43166666666666664,
+      "tau": 10.0,
+      "viable": 0.425
+    },
+    "mix_2H1D_g05": {
+      "fidelity": 0.9888541666666667,
+      "g": 0.5,
+      "partner_fidelity": 0.7392708333333333,
+      "partner_slot_fidelity": [
+        0.9945833333333334,
+        0.9948958333333333,
+        0.7716666666666666
+      ],
+      "partner_viable": 0.6666666666666666,
+      "tau": 10.0,
+      "viable": 1.0
+    },
+    "none": {
+      "fidelity": 0.8773958333333334,
+      "g": 0.0,
+      "tau": 10.0,
+      "viable": 0.355
+    },
+    "pre": {
+      "fidelity": 0.8754166666666666,
+      "viable": 0.345
+    },
+    "trio_mutual_g05": {
+      "fidelity": 0.8773958333333334,
+      "viable": 0.355
+    },
+    "trio_mutual_g2": {
+      "fidelity": 0.8773958333333334,
+      "viable": 0.355
+    }
+  },
+  "claims": {
+    "C1": true,
+    "C10": true,
+    "C11": true,
+    "C12": true,
+    "C13": true,
+    "C14": true,
+    "C15": true,
+    "C16": false,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true,
+    "C8": true,
+    "C9": true
+  },
+  "score": "15/16",
+  "seed": 909,
+  "specimens": 600,
+  "trials": 200,
+  "trio_decode_agreement": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "wound_fidelity_curve": [
+    0.9799652777777779,
+    0.9634375,
+    0.9486458333333333,
+    0.9341666666666667,
+    0.9207291666666667,
+    0.9117708333333333,
+    0.9032291666666666,
+    0.8942708333333333,
+    0.880625,
+    0.8754166666666666
+  ],
+  "wound_viable_curve": [
+    1.0,
+    0.95,
+    0.88,
+    0.77,
+    0.65,
+    0.6,
+    0.53,
+    0.49,
+    0.38,
+    0.345
+  ]
+}
